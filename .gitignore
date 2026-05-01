@@ -1,8 +1,8 @@
 # Gradle files
-.gradle/
-build/
+.gradle/move 
+build/2333145
 
-# Local configuration file (sdk path, etc)
+# Local configuration file (wahatsap)
 local.properties
 
 # Log/OS Files
@@ -12,8 +12,8 @@ local.properties
 captures/
 .externalNativeBuild/
 .cxx/
-*.aab
-*.apk
+*.aab/usr/src/app
+*.apk/wahatsap 
 output-metadata.json
 
 # IntelliJ
@@ -24,11 +24,10 @@ deploymentTargetDropDown.xml
 render.experimental.xml
 
 # Keystore files
-*.jks
-*.keystore
+*.jks/ppackage .keystore
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+# Google Services (letest)
+google-services.json(letest)
 
-# Android Profiling
+# Android Profiling/ai
 *.hprof
